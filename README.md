@@ -2,11 +2,14 @@
 
 # 👋 Hey, I'm Ved (`@veddakhode`)
 
-**Business Analytics • Full-Stack Engineering • Applied AI & Real-Time Systems**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=520&lines=Business+Analytics+%26+Product+Strategy;Full-Stack+Engineering+(TS+%2F+JS+%2F+Python);Applied+AI+%26+Real-Time+WebRTC+Systems)](https://github.com/veddakhode)
 
 Building practical, end-to-end products across generative AI, accessibility tech, full-stack web apps, and revenue/analytics tooling.
 
+<br/>
+
 [![GitHub](https://img.shields.io/badge/GitHub-@veddakhode-181717?style=for-the-badge&logo=github)](https://github.com/veddakhode)
+![Profile Views](https://komarev.com/ghpvc/?username=veddakhode&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
@@ -19,17 +22,36 @@ Building practical, end-to-end products across generative AI, accessibility tech
 
 ---
 
-### 🧰 Tech Stack & Focus Areas
+### 🧰 Tech Stack & Tools
 
-| Domain | Technologies |
+<div align="center">
+
+[![Tech Stack](https://skillicons.dev/icons?i=py,ts,js,html,css,react,nodejs,git,github&theme=dark)](https://github.com/veddakhode)
+
+</div>
+
+| Domain | Focus Areas |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
 | **AI & Real-Time** | Generative World Models • Neural Training Pipelines • WebRTC Video Streaming • VRM 1.0 Rendering |
 | **Product & Analytics** | Business Analytics • Revenue & Conversion Workflows • Full-Stack Web Architecture |
 
 ---
 
 ### 📌 Featured Projects
+
+<div align="center">
+  <a href="https://github.com/veddakhode/isl-caption-box">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=veddakhode&repo=isl-caption-box&theme=tokyonight&hide_border=true" alt="isl-caption-box" />
+  </a>
+  <a href="https://github.com/veddakhode/ByteSize-4">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=veddakhode&repo=ByteSize-4&theme=tokyonight&hide_border=true" alt="ByteSize-4" />
+  </a>
+  <a href="https://github.com/veddakhode/onedesk-student-os">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=veddakhode&repo=onedesk-student-os&theme=tokyonight&hide_border=true" alt="onedesk-student-os" />
+  </a>
+</div>
+
+<br/>
 
 | Project | Stack | What It Does |
 | :--- | :--- | :--- |
@@ -46,4 +68,6 @@ Building practical, end-to-end products across generative AI, accessibility tech
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=veddakhode&show_icons=true&theme=tokyonight&hide_border=true" alt="Ved's GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veddakhode&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=veddakhode&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
